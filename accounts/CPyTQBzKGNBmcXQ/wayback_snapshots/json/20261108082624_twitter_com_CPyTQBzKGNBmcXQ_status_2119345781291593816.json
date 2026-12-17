@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1135334607199490048",
+    "conversation_id": "2118694719265947913",
+    "created_at": "2026-11-08T08:26:24.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T09:26:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119345781291593816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1517113519522873344",
+          "start": 0,
+          "username": "xxNYAS_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119345781291593816",
+    "in_reply_to_user_id": "1517113519522873344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118694719265947913",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xxNYAS_ 超可愛欸！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1702,
+        "media_key": "3_2118694715142938624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcdnjuXoAAQNTi.jpg",
+        "width": 1276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1135334607199490048",
+        "conversation_id": "2118694719265947913",
+        "created_at": "2026-11-08T08:26:24.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:26:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119345781291593816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1517113519522873344",
+              "start": 0,
+              "username": "xxNYAS_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119345781291593816",
+        "in_reply_to_user_id": "1517113519522873344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118694719265947913",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xxNYAS_ 超可愛欸！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118694715142938624"
+          ]
+        },
+        "author_id": "1517113519522873344",
+        "conversation_id": "2118694719265947913",
+        "created_at": "2026-11-06T13:19:19.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T14:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118694719265947913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AsBqU7SnfJ",
+              "end": 27,
+              "expanded_url": "https://x.com/xxNYAS_/status/2118694719265947913/photo/1",
+              "media_key": "3_2118694715142938624",
+              "start": 4,
+              "url": "https://t.co/AsBqU7SnfJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118694719265947913",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118694715142938624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 433,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "熊通勤 https://t.co/AsBqU7SnfJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-06-02T23:57:18.000Z",
+        "description": "帳號為記錄用 你們想看或不想看都可以 但檢舉者 不理解者 破壞者 你們應該在地獄裡燃燒",
+        "id": "1135334607199490048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119345781291593816",
+        "name": "紅雪",
+        "pinned_tweet_id": "1786206882404987000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1135334607199490048/1767457835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007490124725272576/rq_6M-eJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5503,
+          "following_count": 308,
+          "like_count": 91534,
+          "listed_count": 12,
+          "media_count": 470,
+          "tweet_count": 10162
+        },
+        "url": "",
+        "username": "CPyTQBzKGNBmcXQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-21T12:10:42.000Z",
+        "description": "にゃんぱいあスキ/♀/AB型/うお座.雙魚\n🩹⛓️🌧️❄️🥛🤍💉🩺\nみあき:@MEASUREMEN7加油加油",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 38,
+                "username": "MEASUREMEN7"
+              }
+            ]
+          }
+        },
+        "id": "1517113519522873344",
+        "is_identity_verified": false,
+        "location": "ダンボール",
+        "most_recent_tweet_id": "2119329371131609175",
+        "name": "すこやすい.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1517113519522873344/1766330831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028627863331586048/onHzy_Oo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1925,
+          "following_count": 1215,
+          "like_count": 19954,
+          "listed_count": 7,
+          "media_count": 416,
+          "tweet_count": 3912
+        },
+        "url": "",
+        "username": "xxNYAS_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

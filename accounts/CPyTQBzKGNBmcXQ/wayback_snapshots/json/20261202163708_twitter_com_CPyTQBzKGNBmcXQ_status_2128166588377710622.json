@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1135334607199490048",
+    "conversation_id": "2128093855224582561",
+    "created_at": "2026-12-02T16:37:08.000Z",
+    "display_text_range": [
+      11,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:37:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128166588377710622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1945771975332569088",
+          "start": 0,
+          "username": "MoriNeori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128166588377710622",
+    "in_reply_to_user_id": "1945771975332569088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128150147817443749",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MoriNeori 有可能？不過還是希望睡醒就好了w\n喝醉嗎？那感覺還真是不太好的會有回憶呢……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1135334607199490048",
+        "conversation_id": "2128093855224582561",
+        "created_at": "2026-12-02T16:37:08.000Z",
+        "display_text_range": [
+          11,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:37:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128166588377710622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1945771975332569088",
+              "start": 0,
+              "username": "MoriNeori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128166588377710622",
+        "in_reply_to_user_id": "1945771975332569088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128150147817443749",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MoriNeori 有可能？不過還是希望睡醒就好了w\n喝醉嗎？那感覺還真是不太好的會有回憶呢……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945771975332569088",
+        "conversation_id": "2128093855224582561",
+        "created_at": "2026-12-02T15:31:49.000Z",
+        "display_text_range": [
+          17,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:31:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128150147817443749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1135334607199490048",
+              "start": 0,
+              "username": "CPyTQBzKGNBmcXQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128150147817443749",
+        "in_reply_to_user_id": "1135334607199490048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128093855224582561",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CPyTQBzKGNBmcXQ 是流感嗎…我上次上吐下瀉還是去年喝醉酒了……還真是不好的記憶啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-06-02T23:57:18.000Z",
+        "description": "帳號為記錄用 你們想看或不想看都可以 但檢舉者 不理解者 破壞者 你們應該在地獄裡燃燒",
+        "id": "1135334607199490048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128166588377710622",
+        "name": "紅雪",
+        "pinned_tweet_id": "1786206882404987000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1135334607199490048/1767457835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119804830952923136/3fmJXcZK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5538,
+          "following_count": 308,
+          "like_count": 92086,
+          "listed_count": 12,
+          "media_count": 470,
+          "tweet_count": 10210
+        },
+        "url": "",
+        "username": "CPyTQBzKGNBmcXQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T09:06:15.000Z",
+        "description": "MtF🏳️‍⚧️(如果造成了误解/困扰 我非常抱歉 ! )｜正在努力学习｜東雲絵名推し｜偶像@omrice4869老师！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 46,
+                "username": "omrice4869"
+              }
+            ]
+          }
+        },
+        "id": "1945771975332569088",
+        "is_identity_verified": false,
+        "location": "中国 陕西省 西安市",
+        "most_recent_tweet_id": "2128150147817443749",
+        "name": "森ねおり",
+        "pinned_tweet_id": "2112010439764939121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945771975332569088/1773309117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104397732756738048/faf4CRhO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 201,
+          "like_count": 4570,
+          "listed_count": 1,
+          "media_count": 89,
+          "tweet_count": 606
+        },
+        "url": "",
+        "username": "MoriNeori",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

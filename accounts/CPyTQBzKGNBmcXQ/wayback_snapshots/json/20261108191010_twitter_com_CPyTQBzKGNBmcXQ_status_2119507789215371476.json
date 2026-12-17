@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1135334607199490048",
+    "conversation_id": "2119477444076011550",
+    "created_at": "2026-11-08T19:10:10.000Z",
+    "display_text_range": [
+      17,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T20:10:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119507789215371476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1158756732664872962",
+          "start": 0,
+          "username": "linying36052780"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119507789215371476",
+    "in_reply_to_user_id": "1158756732664872962",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119507021129269728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linying36052780 啊啊謝謝遺灰稱讚(,,&gt;ω&lt;,,)\n這麼晚還沒睡嗎？要早點休息哦~\n還是剛醒呢？那就好好享受夜晚吧！"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119507021129269728].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119507021129269728",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119507021129269728"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1135334607199490048",
+        "conversation_id": "2119477444076011550",
+        "created_at": "2026-11-08T19:10:10.000Z",
+        "display_text_range": [
+          17,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T20:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119507789215371476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1158756732664872962",
+              "start": 0,
+              "username": "linying36052780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119507789215371476",
+        "in_reply_to_user_id": "1158756732664872962",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119507021129269728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linying36052780 啊啊謝謝遺灰稱讚(,,&gt;ω&lt;,,)\n這麼晚還沒睡嗎？要早點休息哦~\n還是剛醒呢？那就好好享受夜晚吧！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-06-02T23:57:18.000Z",
+        "description": "帳號為記錄用 你們想看或不想看都可以 但檢舉者 不理解者 破壞者 你們應該在地獄裡燃燒",
+        "id": "1135334607199490048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119507789215371476",
+        "name": "紅雪",
+        "pinned_tweet_id": "1786206882404987000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1135334607199490048/1767457835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007490124725272576/rq_6M-eJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5511,
+          "following_count": 308,
+          "like_count": 91687,
+          "listed_count": 12,
+          "media_count": 472,
+          "tweet_count": 10181
+        },
+        "url": "",
+        "username": "CPyTQBzKGNBmcXQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-06T15:08:28.000Z",
+        "description": "msk你無敵了，不發血圖也封我號",
+        "id": "1158756732664872962",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113198200886874489",
+        "name": "遺灰6.0",
+        "pinned_tweet_id": "2084555947012469196",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1158756732664872962/1785135023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081632135363125248/KPI4bG_O_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 252,
+          "like_count": 1156,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 232
+        },
+        "url": "",
+        "username": "linying36052780",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
